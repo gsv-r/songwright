@@ -1,8 +1,9 @@
 # Section development reference
 
 Local vocabulary for what changes across sections. Arrangement owns formal
-structure; these entries describe the audible execution of a passage. Rules
-live in `references/instructions/performance.md`. Consult via `index.md`.
+structure; these entries describe the audible execution of a passage. Rules and
+section-marker guidance live in `references/instructions/performance.md`. Consult
+via `index.md`.
 
 ### Slow build
 

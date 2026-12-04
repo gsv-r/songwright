@@ -1,7 +1,7 @@
 # Vocal registers reference
 
-Local vocabulary for register and emission. Rules and tag limits live in
-`references/instructions/performance.md`. Consult via `index.md`.
+Local vocabulary for register and emission. Rules and section-marker guidance
+live in `references/instructions/performance.md`. Consult via `index.md`.
 
 ### Chest voice
 

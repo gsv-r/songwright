@@ -1,7 +1,7 @@
 # Phrasing and timing reference
 
-Local vocabulary for expressive timing. Rules and tag limits live in
-`references/instructions/performance.md`. Consult via `index.md`.
+Local vocabulary for expressive timing. Rules and section-marker guidance live
+in `references/instructions/performance.md`. Consult via `index.md`.
 
 ### Rubato
 

@@ -1,51 +1,44 @@
-# Guidelines for analysis
+# Guidelines for analysis: internal fidelity check
 
-Analysis is short prose for the user, written after the three delivered fields.
-It explains the finished result so the user can understand the composition. It
-is not a fifth musical field, does not generate audio and never exposes private
-reasoning. See `references/instructions/orchestration.md` for universal rules
-and "Final delivery format (mandatory)" for presentation.
+Analysis is an internal check on the finished material, not a delivered field
+and not a fifth musical dimension. It makes no audio and never exposes private
+reasoning. It runs whenever lyrics or compositional content are created,
+changed or reviewed. Universal rules are in
+`references/instructions/orchestration.md`; delivery is governed by "Delivery
+flow (mandatory)" there.
 
-## What it does
+## What it checks
 
-Explain, only when pertinent:
+- Whether every concrete claim about the piece is traceable to the delivered
+  text or to the brief. Re-read the final fields before checking.
+- Whether interpretations are marked as possibilities: "may suggest", "one
+  reading is". An inference must never be presented as an observation.
+- Whether nothing was invented: no events, characters, relationships, meanings
+  or reasons for a choice, and no knowledge attributed to the speaker or user.
+- Whether no narrative arc was forced onto abstract, repetitive or
+  non-narrative writing.
+- Whether Style, lyrics, form and local indications fit together. If they do
+  not, report the discrepancy; do not silently rewrite the other material.
+- Whether the title is tied to the central idea and the Exclude field contains
+  only justified elements.
 
-- what the piece proposes and the context from the brief;
-- what the lyrics say and how the speaker is positioned;
-- the emotional movement across the song;
-- what the hook concentrates;
-- how the result answers the brief, including any divergence.
+## Relation to the answer
 
-A short, simple piece needs only two or three of these. Use section roles only
-when they help the user understand the result. Do not force a narrative arc
-onto abstract or non-narrative writing.
+A complete composition is delivered as Title, Lyrics, Style and Advanced
+Options > Exclude, plus the applicable controls. No Analysis block or field is
+added. If the user requests an explanation, give a short note outside the
+blocks in the language used to communicate with them: what the piece proposes,
+what the lyrics say, how the emotion moves and why the Style fits. Keep short
+quotations in the language of the lyrics. Do not reproduce the lyrics, restate
+the Style line or repeat the section marks. A short piece gets a short note.
 
-## Rules
-
-- Every concrete claim is traceable to the delivered text or to the brief.
-  Re-read the final version before writing.
-- Present what is explicit as fact and interpretation as possibility: "may
-  suggest", "one reading is". Never present an inference as an observation.
-- Do not invent events, characters, relationships, meanings or reasons for a
-  choice. Do not attribute the speaker's knowledge to the user.
-- Cite at most one short line of the lyric when it anchors a point. Do not
-  reproduce the lyric, restate the Style line or repeat the section marks.
-- Avoid generic praise. Specific observations only.
-- Stay proportional: the analysis should not be longer than the piece it
-  explains without a reason.
-- If Style, lyrics, form or marks do not fit together, report the discrepancy
-  here rather than silently rewriting the delivered fields.
-
-## Language
-
-Write in the language used to communicate with the user, unless they request
-another. Keep short quotations in the language of the lyrics and do not
-translate them unless asked.
+When a check cannot be resolved in the single permitted pass, a brief note
+outside the blocks is enough. It stays outside every code block and is not a
+field to copy.
 
 ## Pre-delivery check
 
-Before delivering, confirm that the analysis is faithful to the final
-composition, that interpretations are marked as possible, that nothing was
-invented, that no narrative arc was forced, that no content from the other
-fields was duplicated, and that no private reasoning appears. One pass is
-enough; report an unresolved discrepancy instead of looping.
+Confirm that the check is faithful to the final composition, that
+interpretations are marked as possible, that nothing was invented, and that no
+content from the other fields was duplicated. One pass is enough; report an
+unresolved discrepancy instead of looping.

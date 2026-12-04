@@ -1,7 +1,7 @@
 # Vocal articulation reference
 
-Local vocabulary for how notes are connected and shaped. Rules and tag limits
-live in `references/instructions/performance.md`. Consult via `index.md`.
+Local vocabulary for how notes are connected and shaped. Rules and section-marker
+guidance live in `references/instructions/performance.md`. Consult via `index.md`.
 
 ### Legato
 

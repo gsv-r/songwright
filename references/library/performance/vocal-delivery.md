@@ -1,7 +1,7 @@
 # Vocal delivery reference
 
-Local vocabulary for the basic way a voice is used. Rules and tag limits live
-in `references/instructions/performance.md`. Consult via `index.md`.
+Local vocabulary for the basic way a voice is used. Rules and section-marker
+guidance live in `references/instructions/performance.md`. Consult via `index.md`.
 
 ### Whispered
 

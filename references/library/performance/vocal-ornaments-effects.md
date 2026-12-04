@@ -1,7 +1,7 @@
 # Vocal ornaments and effects reference
 
-Local vocabulary for audible detail on a note. Rules and tag limits live in
-`references/instructions/performance.md`. Consult via `index.md`.
+Local vocabulary for audible detail on a note. Rules and section-marker guidance
+live in `references/instructions/performance.md`. Consult via `index.md`.
 
 ### Vibrato
 

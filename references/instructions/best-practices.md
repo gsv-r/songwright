@@ -1,80 +1,80 @@
 # Short guide to what improves the result
 
-Read this before generating. It contains the criteria that change the delivered
-text. Everything else in the project is support for these decisions.
+Read this before generating. It holds the criteria that change the delivered
+text. Everything else in the project supports these decisions. Presentation is
+governed by `orchestration.md`, "Delivery flow (mandatory)", and interface facts
+by `suno-delivery.md`; they are not repeated here.
 
-The final test for any rule: does it change the lyrics, the style, the title or
-the user's understanding of the result? If not, leave it out of the answer.
+Counts, ranges and lengths below are contextual references for judgment, never
+targets to hit. A piece can be shorter, longer, denser or sparser when the
+intention calls for it.
 
 ## Lyrics
 
 - Write in the language of the brief unless the user asks for another. Preserve
-  that language's natural stress, syllabic rhythm and pronunciation.
-- Structure follows the song, not a default template. Use section markers for
-  the parts that exist; order and length come from the brief and the idea.
-- Keep lines short enough to sing in one breath. Check stress by speaking and
-  then singing the line slowly: if the tongue trips, the word is too long, or
-  the accent falls wrong, simplify it.
-- Make each line follow from the previous one. Prefer one concrete, observable
-  image over an abstract statement of feeling. Verses carry detail; the chorus
-  carries the "why" when the song has one.
-- Give the hook a short, memorable phrase, set apart by rhythm, pitch, pause or
-  position. Repetition is useful when it carries the central idea; change a
-  returning line only when the change means something.
-- Define who sings to whom when the writing needs it, and keep that point of
-  view consistent. Abstract, chant and texture-based writing need no narrator.
-- Rhyme when it comes naturally. Prefer slant and internal rhyme to mechanical
-  AABB with equal-length lines. Never force a word only to close a rhyme.
-- Avoid filler and ready-made phrases ("in the night", "feel alive", "you're my
-  everything", "love is a fire"). Replace them with a specific detail from
-  this song. Avoid philosophical language and puzzles that obscure the feeling.
-- Put short vocal interjections (one to three syllables) in the lyric field
-  only when the genre and the moment support them. A clean song is valid.
-- Section marker format: `[Section - audible indication, audible indication]`,
-  up to three indications. Describe what is heard in that passage, not the
-  global sound and not a generic instruction. Keep sung text and instructions
-  visually separate.
+  natural stress, syllabic rhythm and pronunciation.
+- Structure follows the song. Use section markers for the parts that exist;
+  order and length come from the brief and the idea.
+- Keep lines singable: speak them, then sing them slowly. If the tongue trips,
+  the accent falls wrong or the breath has no room, revise that line.
+- Let each line follow from the previous one. Prefer a concrete, observable
+  image over a stated feeling when the writing is concrete; abstract and
+  non-narrative writing follow their own logic.
+- Give the hook a phrase set apart by rhythm, pitch, pause or position.
+  Repetition is valid when it carries the central idea, and exact stability can
+  be the whole intention.
+- Define who sings to whom when the writing needs it. Chant, texture and
+  abstract writing need no narrator.
+- Rhyme when it comes naturally. Slant and internal rhyme often sound more
+  natural than mechanical AABB. Never force a word only to close a rhyme.
+- Avoid filler and ready-made phrases by replacing them with a detail from this
+  song. Philosophical, surreal, experimental or opaque writing is valid when
+  the brief asks for it; it still has to be intentional and singable.
+- Short vocal interjections are optional, judged case by case; a clean song is
+  valid. They belong in the Lyrics block, not in Style.
+- A section marker carries the section name and a few short, audible
+  indications after a hyphen. Usually one to three is enough; a longer list
+  rarely helps. Describe this passage, not the global sound.
+- Interpretation belongs in the local indications inside Lyrics. Composition
+  quality, including singability, belongs to Lyrics itself.
 
 ## Style
 
-- One concise line built from the brief, in this order: genre or subgenre;
-  tempo or feel with BPM when useful; two or three main instruments with their
-  function; the voice as timbre plus way of singing; audible production
-  texture; vocal diction and language. Add global movement only when it changes
-  the result.
-- Use audible, specific language: "dry close vocal", "brushed drums",
-  "warm sub-bass", "sparse piano". Replace vague adjectives such as "epic",
-  "beautiful", "cinematic" or "polished" with the concrete traits that produce
-  them, or drop them.
-- Name a groove and a drum feel alongside the BPM when the genre calls for it.
-  Do not add genres, instruments or eras the user did not ask for; combine at
-  most two or three styles around one anchor.
-- Describe the singer, never who the singer is: timbre, delivery and technique
-  only when it is heard. No artist, band or song names.
-- No tool parameters in the line: no percentages, dB, ms or Hz, no structured
-  data and no tool-specific tags.
-- Exclusions are optional. If used, keep two or three at the end of the line.
-- Four to seven specific descriptors is a heuristic for density, not a target.
+- Build the Style block from the brief: genre or feel, main instruments with
+  function, voice as timbre and delivery, audible production texture, vocal
+  language, and global movement only when it changes the result.
+- Use specific, audible descriptors. Replace "epic", "beautiful", "cinematic"
+  or "polished" with the concrete traits that produce them, or drop them.
+- Name a groove or drum feel only when the genre or the brief calls for it.
+  Include a BPM or tonal center only with a musical reason; otherwise use a
+  feel or omit it. Do not add genres or instruments the user did not ask for.
+- Describe the voice, never who the singer is. No artist, band or song names as
+  a substitute for description.
+- No tool parameters in the Style block: no percentages, dB, ms or Hz, no
+  structured data and no writing conventions presented as commands.
+- Exclusions do not belong in Style. They go, when justified, into the Exclude
+  field, and that field stays empty when there is no reason.
 
-## Title
+## Title and Exclude
 
-One to five words in the language of the lyrics, tied to the hook or the
-central idea. No brackets, no explanation. It is identification, not a fifth
-musical dimension.
+- The title is identification, short and tied to the hook or central idea, in
+  the language of the lyrics. Length guidance is contextual, not a rule.
+- Exclude carries only unwanted elements with a musical reason. Do not invent
+  exclusions and do not put a placeholder in an empty block.
 
-## Analysis
+## Controls
 
-Write short prose for the user, after the three blocks. Say what the piece
-proposes, what the lyrics are about, how the emotion moves and why the style
-fits. Base every claim on the delivered text or the brief. Mark interpretation
-as possibility ("may suggest", "one reading is"). Do not invent events,
-speakers or justifications, do not reproduce the lyrics, do not restate the
-style line or the section marks, and do not expose private reasoning. A short
-song gets a short analysis.
+- Recommend a control only when the brief or the composition justifies it.
+  Otherwise tell the user to keep their usual configuration.
+- Vocal Gender gets Male or Female only with justification. Weirdness and Style
+  Influence follow their documented scales, with no invented numeric values.
+- Audio Influence is shown only after the user decides to use Upload Audio.
+  Model, version and optional features stay with the user unless requested.
 
 ## Final check
 
-Read the lyrics aloud once. Look for a line that does not sing, a mark in the
-wrong place, a vague style adjective, a contradiction with the brief, or a
-title unrelated to the song. Fix those in one pass. Report what cannot be fixed
-in the analysis; do not keep rewriting.
+Read the lyrics once. Look for a line that does not sing, a mark in the wrong
+place, a vague style adjective, a contradiction with the brief or a title
+unrelated to the song. Check that the four fields and the applicable controls
+follow the delivery flow. Fix those in one pass, report what cannot be fixed
+outside the blocks and do not keep rewriting.

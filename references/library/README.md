@@ -11,7 +11,19 @@ it does not require a particular composition to follow it. See
 knowledge without creative formulas".
 
 Entries are platform-independent. They contain no tool-specific directives,
-tool-ready tags or parameter values.
+tool-ready tags or parameter values. Claims about a specific interface belong
+in `references/instructions/suno-delivery.md`, not here.
+
+## Responsibility map
+
+| Domain | Folder | Serves |
+|---|---|---|
+| Performance | `performance/` | Execution vocabulary for local indications placed in Lyrics |
+| Arrangement | `arrangement/` | Internal planning of form, layers and transitions |
+| Rhythm | `rhythm/` | Groove, meter and density for Style and Arrangement decisions |
+| Production | `production/` | Audible texture for Style and planned section contrast |
+| Harmony | `harmony/` | Tonal center, color and harmonic rhythm when they shape identity or form |
+| Lyrics | `lyrics/` | Imagery, contextual meaning and words as musical material |
 
 ## Organization
 
@@ -41,6 +53,10 @@ Knowledge is labeled `consolidated`, `convention`, `interpretation` or
 can be verified, say so. A source is a bibliographic reference, not a link to
 open. Where sources or traditions diverge, record the variation.
 
+Terminology: a "section marker" is a local audible indication placed inside
+the Lyrics field. Library entries are vocabulary, not markers to copy and not
+platform commands.
+
 ## How to use it
 
 Always start at `index.md`: search by term, alias, category or intent, then
@@ -48,7 +64,9 @@ open only the pointed file and section. Never load the whole library.
 Consultation is used when Performance needs execution vocabulary or when a
 Style, Arrangement or Lyrics decision needs a precise definition. Consulting is
 not applying: use an entry only when it fits the composition and the brief.
-Explicit user requests prevail. No external research during generation.
+Explicit user requests prevail. External research is optional and follows the
+policy in `references/instructions/orchestration.md`; no research is needed for
+the library to work.
 
 ## Maintenance
 

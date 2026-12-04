@@ -1,40 +1,62 @@
 # Music Director
 
-Music Director turns a brief into musical direction written as text. It produces
-three copyable fields: lyrics, a style line and a title. A short analysis explains
-the result to you. The skill makes no audio and does not operate a
-music-generation platform.
+Music Director turns a brief into musical direction written as text. It
+prepares material for manual entry into the Custom Mode of Suno. It makes no
+audio, operates no music-generation platform and spends no credits.
 
 ## What it helps with
 
 - Developing a vocal or instrumental piece from a brief.
-- Writing a one-line style description, or reviewing one you already have.
+- Writing a title and a Style description, or reviewing one you already have.
 - Writing or reviewing lyrics: prosody, imagery, singability, hook, structure.
-- Planning section order, layers and transitions. This stays internal, folded
-  into lyrics and style.
+- Planning section order, layers and transitions. This stays internal and is
+  translated selectively into Style or local indications in Lyrics.
 - Writing audible performance indications into the lyric sections.
 - Analyzing a finished piece or adapting lyrics into another language.
 - Translating a musical reference into generic descriptors, without copying it.
 
-## How it works
+## Four responsibilities
 
-The brief supplies the material. The agent decides what the piece needs, writes
-the three fields and explains the result. Anything that leaves those four
-outputs unchanged is left out of the answer.
+| Responsibility | Owns |
+|---|---|
+| Lyrics | Composition, meaning, narrative, images, prosody, meter, rhymes, hook, text structure, singability |
+| Arrangement | Form, sections, order, layers, entries, exits, density, transitions; internal plan only |
+| Style | Global sound: genre, instrumentation, voice as timbre, texture, groove, general movement |
+| Performance | Execution: articulation, intensity, phrasing, register, timing, dynamics, section variations |
 
-`references/instructions/best-practices.md` is the short guide to the criteria
-that matter. `references/instructions/orchestration.md` holds the universal
-rules. Each module owns one deliverable. The local library supplies vocabulary
-when a term needs grounding.
+Singability is part of composition, so it belongs to Lyrics. Interpretation
+belongs to Performance. Arrangement produces no field of its own: its decisions
+are translated into Style, into a local indication in Lyrics, or left out when
+they are only planning. Performance indications are placed locally inside
+Lyrics.
 
 ## Delivery format
 
-The answer has three fenced code blocks in a fixed order: lyrics, style, title.
-A short analysis follows as ordinary prose. The blocks contain only the generated
-text, with no labels above or inside them, so copying a block gives clean
-material. Field identifiers never appear in the answer. The full definition is
-in `references/instructions/orchestration.md`, "Final delivery format
-(mandatory)".
+For a complete composition the answer has four copyable fields, in this fixed
+order: **Title**, **Lyrics**, **Style**, **Advanced Options > Exclude**. The
+label sits outside its block; the block contains only the text for that Suno
+field. Exclude stays empty when nothing should be excluded. No field is filled
+just to fill it.
+
+Standard controls are then presented separately: Instrumental, Vocal Gender,
+Weirdness, Style Influence and, only when the user has chosen Upload Audio,
+Audio Influence. Model, version and other optional features remain the user's
+choice unless they asked for a specific recommendation. When no setting has a
+musical justification, keep your usual configuration.
+
+Partial requests present only the pertinent elements. See
+`references/instructions/orchestration.md`, "Delivery flow (mandatory)", and
+`references/instructions/suno-delivery.md` for the full mapping and evidence
+rules.
+
+## How it works
+
+The brief supplies the material. The agent decides what the piece needs, writes
+the fields and follows the delivery flow. `best-practices.md` holds the criteria
+that matter; `orchestration.md` holds the universal rules. Each module owns one
+responsibility. The local library supplies vocabulary when a term needs
+grounding. External research is optional and is never required for the skill to
+work.
 
 ## Getting started
 
@@ -58,7 +80,8 @@ music-director/
     │   ├── lyrics.md
     │   ├── orchestration.md
     │   ├── performance.md
-    │   └── style.md
+    │   ├── style.md
+    │   └── suno-delivery.md
     └── library/
         ├── README.md
         ├── index.md
@@ -70,5 +93,5 @@ music-director/
         └── rhythm/
 ```
 
-`AGENTS.md` is a pointer for tools that load that file automatically. It holds
-no separate rules.
+`AGENTS.md` is a short pointer for tools that load that file automatically. It
+holds no separate rules.

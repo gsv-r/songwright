@@ -1,6 +1,6 @@
 # Vocal dynamics reference
 
-Local vocabulary for dynamic shape. Rules and tag limits live in
+Local vocabulary for dynamic shape. Rules and section-marker guidance live in
 `references/instructions/performance.md`. Consult via `index.md`.
 
 ### Crescendo and diminuendo
