@@ -1,5 +1,5 @@
 ---
-name: music-director
+name: songwright
 description: >-
   Turns a creative brief into structured, text-only material for manual entry
   in Suno Custom Mode: a title, lyrics with section and local performance
@@ -11,7 +11,7 @@ description: >-
   renders, or produces audio and never operates a music-generation platform.
 ---
 
-# Music Director
+# Songwright
 
 A text-only skill. It prepares copyable fields for the Custom Mode of Suno. The
 user enters them by hand. It makes no audio, opens no music-generation account

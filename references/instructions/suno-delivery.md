@@ -1,6 +1,6 @@
 # Suno Custom Mode delivery: mapping and evidence
 
-This file concentrates the mapping between Music Director material and the
+This file concentrates the mapping between Songwright material and the
 fields and controls of Suno Custom Mode. It also records the evidence classes
 and the traceable sources used for interface claims. It is reference
 documentation, not a generation step and not an instruction to operate Suno.
@@ -8,7 +8,7 @@ Universal rules are in `references/instructions/orchestration.md`.
 
 ## Field mapping
 
-| Custom Mode element | Content prepared by Music Director | Notes |
+| Custom Mode element | Content prepared by Songwright | Notes |
 |---|---|---|
 | Title | Definitive title only | From the brief or the central idea/hook. No commentary in the block. |
 | Lyrics | Structured lyrics with section markers and local Performance indications | Arrangement's sung structure is translated here. Instrumental pieces carry section structure and instrumental execution indications, never invented sung text. |
@@ -21,7 +21,7 @@ Lyrics, Style, Advanced Options > Exclude.
 
 ## Standard controls
 
-| Control | Rule for Music Director |
+| Control | Rule for Songwright |
 |---|---|
 | Instrumental | On or off according to the composition. |
 | Vocal Gender | Male or Female only with a justification; otherwise no indication. |
@@ -30,7 +30,7 @@ Lyrics, Style, Advanced Options > Exclude.
 
 ## Conditional control
 
-| Control | Rule for Music Director |
+| Control | Rule for Songwright |
 |---|---|
 | Audio Influence | Present only when the user has decided to use Upload Audio; otherwise omit it. Never recommend Upload Audio automatically. |
 

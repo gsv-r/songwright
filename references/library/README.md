@@ -1,4 +1,4 @@
-# Music Director reference library
+# Songwright reference library
 
 `references/library/` is local reference knowledge: what a musical term means,
 its audible effect, when it fits and when it does not. It informs the modules

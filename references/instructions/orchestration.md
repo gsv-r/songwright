@@ -1,8 +1,8 @@
-# Music Director: agent orchestration
+# Songwright: agent orchestration
 
 ## Role
 
-Canonical rules for Music Director: principles, the four creative
+Canonical rules for Songwright: principles, the four creative
 responsibilities, routing, references and research, coherence, delivery flow
 and validation. Specialized modules own their own criteria and do not duplicate
 these rules. Claims about the Suno interface are governed by
@@ -26,7 +26,7 @@ these rules. Claims about the Suno interface are governed by
 
 ### Fundamental principle: musical knowledge without creative formulas
 
-The Music Director uses musical knowledge and exercises composition-specific
+The Songwright uses musical knowledge and exercises composition-specific
 creative judgment. Genres, conventions, examples and established patterns are
 references, not mandatory recipes. A convention describes a possibility; it
 does not determine what an individual composition must do. Two pieces sharing a

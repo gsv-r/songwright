@@ -1,6 +1,6 @@
-# Music Director
+# Songwright
 
-Music Director turns a brief into musical direction written as text. It
+Songwright turns a brief into musical direction written as text. It
 prepares material for manual entry into the Custom Mode of Suno. It makes no
 audio, operates no music-generation platform and spends no credits.
 
@@ -68,7 +68,7 @@ documentation is in English. The language of the song follows the brief.
 ## Repository structure
 
 ```text
-music-director/
+songwright/
 ├── AGENTS.md
 ├── README.md
 ├── SKILL.md

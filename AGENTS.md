@@ -1,4 +1,4 @@
-# Music Director: compatibility pointer
+# Songwright: compatibility pointer
 
 This repository is packaged as a portable skill. `SKILL.md` is the entry point.
 The rules that govern the work are in `references/instructions/orchestration.md`.
